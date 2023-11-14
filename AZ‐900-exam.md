@@ -9,4 +9,8 @@ Introduction
 Cloud concept
 1. compute/network/storage
 2. low cost/easy adoption/unlimited resources
-3. Terms: HA/Scalablity/Predictability/Reliability/Security/Gov/Manageability
+3. Terms: 
+* HA, Reliability [resilience] 
+* Scalability
+* Predictability, Security
+* Gov, Manageability
