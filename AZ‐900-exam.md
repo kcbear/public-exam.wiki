@@ -1,1 +1,7 @@
-Welcome to the AZ-exam wiki!
+Introduction
+1. Azure portal - one stop shop managing resources
+2. Azure CLI - manage resources
+3. Azure PowerShell - with modules and 'cmdlets' to fit in workflow
+4. Azure Cloud Shell - works from anywhere: browser/mobile. 
+5. Azure mobile Apps
+6. ARM templates - automate infra setup/idempotent
