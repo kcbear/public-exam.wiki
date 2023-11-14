@@ -23,4 +23,7 @@ Cloud service models
 
 Compute
 1. scale set/HA/Auto scaling. Baseline VM is what to be copied to make the scale set VMs
-
+2. PaaS, app services, Server+Network+Storaged managed by Azure
+3. container: self-contained/dependencies inside container/deploy anywhere
+4. App Service; Web Apps; API Apps (backend)
+5.
