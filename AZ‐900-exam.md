@@ -16,7 +16,7 @@ Cloud concept
 * Gov, Manageability
 
 Cloud service models
-* IaaS - bare metal/provisioning servers/no ownership of hardware
-* PaaS - Super set of IaaS = server+network+middleware, web app life cycle/avoid license hell/  
-* SaaS - managed rental software/client pay access fee like Office 365
+* IaaS - VM, VNET, Storage - bare metal/provisioning servers/no ownership of hardware/complete control over infra
+* PaaS - App Services, Azure CDN, Cosmos DB - Super set of IaaS = server+network+middleware, web app life cycle/avoid license hell/  
+* SaaS - Microsoft 365 - managed rental software/client pay access fee
 * Serverless - run on someone's server. e.g. Azure Functions.  - a single function of code can be hosted, deployed, run, managed but no maintain of full application
