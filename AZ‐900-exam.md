@@ -5,3 +5,8 @@ Introduction
 4. Azure Cloud Shell - works from anywhere: browser/mobile. 
 5. Azure mobile Apps
 6. ARM templates - automate infra setup/idempotent
+
+Cloud concept
+1. compute/network/storage
+2. low cost/easy adoption/unlimited resources
+3. Terms: HA/Scalablity/Predictability/Reliability/Security/Gov/Manageability
