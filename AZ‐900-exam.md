@@ -26,4 +26,4 @@ Compute
 2. PaaS, app services, Server+Network+Storaged managed by Azure
 3. container: self-contained/dependencies inside container/deploy anywhere
 4. App Service; Web Apps; API Apps (backend)
-5.
+5. Azure Container Registry: track image/manager files and artifacts for containers/feed image to ACI and AKS/ use Azure identity and security
