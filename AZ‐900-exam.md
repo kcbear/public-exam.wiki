@@ -20,3 +20,7 @@ Cloud service models
 * PaaS - App Services, Azure CDN, Cosmos DB - Super set of IaaS = server+network+middleware, web app life cycle/avoid license hell/  
 * SaaS - Microsoft 365 - managed rental software/client pay access fee
 * Serverless - run on someone's server. e.g. Azure Functions.  - a single function of code can be hosted, deployed, run, managed but no maintain of full application
+
+Compute
+1. scale set/HA/Auto scaling. Baseline VM is what to be copied to make the scale set VMs
+
