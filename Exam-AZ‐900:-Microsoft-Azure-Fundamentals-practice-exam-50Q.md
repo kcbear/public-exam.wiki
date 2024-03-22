@@ -216,8 +216,6 @@ In Azure, a "blob" refers to a type of storage object used within Azure Blob Sto
 
 <p>Early deletion fees DO NOT apply when archived blob is copied to an online blob. Blobs in the archive tier should be stored for a minimum of 180 days. Deleting or rehydrating archived blobs before 180 days will INCUR early deletion fees.</p>
 
-
-
 Q: Azure Trust Centre/ Azure Sentinel
 
 Ans:
@@ -225,26 +223,74 @@ Ans:
 - Customer not GDPR-compliant up to 4% fined
 
 
+Q: <p>You use Multi-Factor Authentication (MFA) Server on-premises to design a multi-factor authentication (MFA) for your Azure deployment.</p>
 
-Q: Design MFA, secure with 2nd method of authentication
-- phone call as 2nd MFA
+Ans:
+
+<p>You should not use Multi-Factor Authentication (MFA) Server on-premises to design a multi-factor authentication (MFA) for your Azure deployment. 
+You should use Azure Multi-Factor Authentication in the cloud instead. 
+
+You can determine which of these two choices would be best by determining what objects that you want to secure, where your users are located, and what features of MFA that you want.</p>
+
 
 Q: Azure architect define Azure resources/adhere compliance
+- Az blueprint
 
 Q: Analyzing Azure cost/reduce cost managing apps
 - budget alert/Credit alert, enterprise agreement?
 
+Ans:
+
+<ul><li>Azure costs can be filtered by the tags assigned to resources and services.</li><li>Invoice Manager is a role available for Cost Management for customers with a Microsoft Customer Agreement.</li><li>AWS Cost and Usage report can be integrated with Azure Cost Management to analyze AWS costs on the Azure portal.</li></ul>
+
+<ul><li>Owner – manage billing settings and access, view all costs, and manage cost configuration.</li><li>Contributor – manage billing settings except for access, view all costs, and manage cost configuration.</li><li>Reader – view billing settings, cost data, and cost configuration.</li><li>Invoice Manager – view and pay invoices, and view cost data and configuration</li><li>Azure subscription creator – create Azure subscriptions, view costs, and manage cost configuration</li></ul>
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/cdb882d4-6d0c-4c9e-a9b6-7260835661e4)
+
 Q: Azure spot VM to reduce cost
+
+Ans:
+- can be evicted based on capacity or max price. Eviction policy
+- Not offer same SLA or HA as regular VM
+- not on B series/low-cost VM
+- Eviction, Spot VM is not deleted by default but storage is deleted. Delete is configured via eviction policy. 
 
 Q: public cloud characteristic
 
-Q: persist data in container/bind mount?
+ans:
+
+<ul><li>Public cloud – Each organization shares the cloud service provider’s infrastructure with the other companies that have subscribed to the cloud.</li><li>Private cloud – The organization deploys its own cloud infrastructure, usually behind a firewall.</li><li>Hybrid cloud – The organization’s deployment is split between resources deployed on the cloud service provider’s infrastructure and resources deployed in its own cloud infrastructure.</li><li>Community cloud – A group of related organizations share infrastructure provided by the cloud service provider for software and development tools that are designed to meet community needs.</li><li>SaaS (software as a service) – The cloud service provider hosts the applications on the cloud servers.</li><li>IaaS (infrastructure as a service) – The cloud service provider maintains all the hardware required for the cloud.</li><li>PaaS (platform as a service) – The organization hosts the deployment platform, including the operating system and application services.</li><li>NaaS (network as a service) – The cloud service provider provides network services over the Internet.</li><li>DSaaS (data science as a service) – The cloud service provider hosts analytics resources for data-driven applications</li></ul>
+
+Q: increase/decrease as needed. **automatically** meet future needs. **from the most advantageous geo location**
+- Elascity (vs Scalability, not auto)
+
+
+Q: <p>You have an application that needs to persist data in a container.&nbsp;&nbsp;The container needs to run on several VMs with access to the same files.</p>
+ans: 
+- NO
+
+<p>A SMB mount or named volume can have the container run on several VMs with access to the same files.</p>
 
 Q: Identity mgmt/Azure AD B2C, reset password option
+<p>You should create a sign-up or sign-in policy and a password reset policy. The sign-up or sign-in policy controls the consumer sign-up and sign-in experiences with a single policy. The sign-up or sign-in policy allows users to choose the right path for either sign-up or sign-in with identity provider credentials, depending on the context. This policy also describes the contents of tokens used for sign-ups or sign-ins from the application.</p>
 
-Q: Azure VM storage replication/ DR
 
-Q: Subscription/Mgmt Grp/Resources Group/Resources
+Q: <p>You need to ensure that applications running on servers in Azure stay up and running. You need to choose a technology that will ensure Azure can replicate resources such as VM storage across different locations to reduce the downtime from power outages or natural disasters and prevent outages from planned Azure updates.</p> 
+- Azure VM storage replication/ DR
 
-Q: Azure Data Box Edge service/ preprocessed removing Personally Identifiable Information (PII)
+Ans: 
+- Region pairs (AZ is not. As widespread natural disasters. AZ is different data centre within the same region) 
 
+Q: Mgmt Grp/Subscription/Resources Group/Resources
+Ans:
+
+<ul><li>Management Groups – this will enable you manage access, policy, and compliance for multiple subscriptions. Subscriptions that are part of a management group will automatically inherit the conditions applied to the management group.</li><li>Subscriptions – this groups together user accounts and resources. Each subscription has a limit or quota on the number of resources you can create and use.</li><li>Resource groups – these are containers which have all the Azure resources, such as web apps, databases, and storage accounts.</li><li>Resources – these are instances of services that you will create, such as virtual machines, storage, or SQL databases.</li></ul>
+
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/2cd66ee4-02ce-462f-ae66-c524651cdb19)
+
+
+Q: <p>You need to install an Azure Data Box Edge device from Microsoft to ensure that data is transferred securely to the cloud after it is preprocessed by removing Personally Identifiable Information (PII).</p> 
+- Azure Data Box Edge service/ preprocessed removing Personally Identifiable Information (PII)
+
+Ans:
+
+<ol><li>Create and configure the Data Box Edge resource</li><li>Install Azure Data Box Edge</li><li>Assign the IP address of 192.168.100.5/24 on the computer connect to the Azure Data Box Edge device</li><li>Activate the Azure Data Box Edge device</li><li>Add and connect to shares on your Data Box Edge device</li><li>Create an IoT Hub resource</li><li>Configure a compute role on your Azure Data Box Edge device</li></ol>
