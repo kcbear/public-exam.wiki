@@ -44,28 +44,78 @@ Ans:
 - util percentages of Azure Res on Azure portal
 - Size of Cosmos DB reservation depends on compute
 
- 
-
 collect log
+Ans:
+- Azure Log Analytics: collect log data from Azure and on-prem
+- Azure Security Centre: monitoring threats within on-prem and Azure workloads/fix discovered vulnerabilities
+- Azure Service Health: track maintenance schedules/health alert
+- Azure Network Watcher: monitor network traffice, identify latency, routing topology, view logs, diagnose routing issues or endpoint unreachable
 
-Azure Blueprints
+App ready and migrate to cloud. Azure Container Service
+Ans:
+- Azure Container Service is PaaS. Portable.
+
+Azure Blueprints. Understand different artifacts
+Ans:
+- Role assignment/RBAC/Role base access control, assign users to a group or a built in role.  Azure Blueprints focus on orchestrating 
+resource deployments and configurations, while RBAC roles control access and permissions to Azure resources. See, **--role "Contributor" **
+```
+az role assignment create --assignee "user@example.com" --role "Contributor" --scope "/subscriptions/{subscriptionId}/resourceGroups/{resourceGroupName}"
+
+```
+
+- ARM templates: JSON file, part of Azure Blueprint, some overlap, Blue Print is an overarching concept to a subscription
+- Policy assignment: allows enforcement of rules and effects
+- resources groups: limit the scope of resources 
 
 Azure TCO Calculator
+Ans:
+- focus calculations on compute,storage, network
 
 Policy mgmt/Initiative definition
+Ans:
+- Initiative definition is a collective of policy definition. 
+- Subscription, mgmt group
+- reducing redundancy. e.g. allowedLocations/allowedSingleLocation
+- tenant limit = 1000
 
-Security/login
 
-Azure Pricing model 
+increase Security/login
+Ans:
+- MFA
+- Azure key vault: an encrypted sol for storing secrets such as passowrd and encryption keys
+- Credential mgr: Control Panel on Windows (totally irrelevant)
 
-report of profitability of product by cost/ cost of ingress & egress
 
-M$ Entra ID Smart Lockout (Azure AD)
-- who can unlock?
+Azure Pricing model. Saving concept
+Ans:
+- Economy of scale
+
+report of profitability of product by cost. Statement about cost of ingress & egress
+And:
+- Ingress to Azure from on prem is not charged
+- Metered plans: charged for outbound data transfer based on Azure datacentre regions, inbound is free
+- Unlimited plan: pay a flat fee on selected port speed, both inbound, outbound are free
+
+Compare Cloud pricing model 
+And:
+- scenarios where consumption is high, consumption based pricing model is less efficient for gauging baseline costs
+
+
+Enhance security, M$ Entra ID Smart Lockout (Azure AD) feature
+Ans:
+- Azure AD lockout is tracked at the level of a data centre. Track independently
+- who can unlock? AD admin but need to wait until lockout duration to expire (1min and LONGER)
+
 
 DNS resiliency
+Ans:
+- Host DNZ zones in Azure DNS
 
 Azure Monitor, root cause of intermittent error
+Ans:
+- Azure Log Analytics
+- Azure Advisor is not. As analyzes resource config and provides recommendation
 
 Azure Functions
 
