@@ -4,18 +4,47 @@ Azure pay as u go
 adv of Azure service
 - reduce boot time
 - reduce device crashes
-Ans: M$ managed Desktop for deployment of workstation & servers
+
+Ans: 
+- M$ managed Desktop for deployment of workstation & servers
 
 XaaS difference
+
 Ans: 
-IaaS: VM+storage+network+OS from cloud provider
-PaaS: app is built and deployed on an Infra without care/install
-SaaS: Software ready and host on cloud base and customer configure their needs
-FaaS: Function aaS. run RPC/serverless computing
+
+- IaaS: VM+storage+network+OS from cloud provider
+
+- PaaS: app is built and deployed on an Infra without care/install
+
+- SaaS: Software ready and host on cloud base and customer configure their needs
+
+- FaaS: Function aaS. run RPC/serverless computing
+
 
 Billing details
+- Multiple subscriptions within a tenant
+- reg Azure Stack, required to re-REGISTERED after adding a subscipriton to an AD tenant
+- Existing key vaults are inaccessible when a subscription added to an AD tenant
 
-Azure Reservation
+Ans:
+- when you add a subscription to M$ Entra ID(Azure AD)
+- user with RBAC roles lose access
+- Admin lose access
+- Existing key vaults are inaccessible until key vault tenant ID changed
+- Managed identities for resources VM/Logic Apps must be re-enabled/recreated
+- registered Azure Stack must be registered
+- Credit entitlements cannot be moved to another subscription
+- Resources can be moved 
+- Azure paid by major currencies
+
+
+Azure Reservation ( it is about SQL database runtimes!)
+Ans:
+- Azure Res discount not applicable if runtimes of two different SQL DB overlap; E.g. 1pm - 3pm is reservation. 1 DB runs 1pm -2pm, 2nd DB 2pm -3pm. Discount covers both
+- util percentages of Azure Res on Azure portal
+- Size of Cosmos DB reservation depends on compute
+
+ 
 
 collect log
 
