@@ -42,14 +42,19 @@ Basics of working data
 
 
 ### Answer business intelligence question
+Using Batch data
 - batch data: quick. minimal change.
 - ETL tool: Azure Data factory, on schedule, 
 - Azure SQL DB/ Azure Synapse for Data warehouse
-- Power BI run against OLAP database over Office 365 license
-- Azure data factory: pipeline, query/combine/select columns/write output
+- Azure data factory in 4 steps: pipeline, query/combine/select columns/write output
+- Power BI run against OLAP database over Office 365 license, build visualization
 
-
-
+Using Streaming data
+- Azure SQL DB (cannot output), (cannout pull from DB)Stream Analytics
+- Website -> Azure event hub (Messaging)-> Stream Analytics, near real-time results
+- Stream analytics, require customer data for lookup reference data, query on new record comes in
+- solution
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/0e1a13fa-a7f9-40c3-9c73-26d48f6f1afd)
 
 
 
