@@ -50,11 +50,21 @@ Using Batch data
 - Power BI run against OLAP database over Office 365 license, build visualization
 
 Using Streaming data
-- Azure SQL DB (cannot output), (cannout pull from DB)Stream Analytics
+- Azure SQL DB (cannot output), (cannot pull from DB)Stream Analytics
 - Website -> Azure event hub (Messaging)-> Stream Analytics, near real-time results
-- Stream analytics, require customer data for lookup reference data, query on new record comes in
+- Stream analytics, require customer data for lookup reference data, query Azure SQL DB on new record
 - solution
 ![image](https://github.com/kcbear/AZ-exam/assets/26342445/0e1a13fa-a7f9-40c3-9c73-26d48f6f1afd)
+
+
+### Azure Data Factory/ cloud based, data integration service, orchestration
+- Data Processing Challenges: require to combine/transform multiple data sources for an insight
+- ETL/
+- ELT/ Azure Synapse, as cheaper now
+- 
+
+
+
 
 
 
