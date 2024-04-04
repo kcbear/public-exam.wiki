@@ -61,8 +61,35 @@ Using Streaming data
 - Data Processing Challenges: require to combine/transform multiple data sources for an insight
 - ETL/
 - ELT/ Azure Synapse, as cheaper now
-- 
 
+Data Factory on Azure Ecosystem
+- Migration? 1 time DB migration: DMA, DMS, file migration: Databox, Azure file sync. ADF for periodic, batch
+- STreaming? orchestrate/mobile event hubs, IoT hubs
+- Transformations? data flow, Databricks for complex   
+
+SQL server integration
+- on prem MSSQL, mature, less cloud connector
+- limited scalability
+- ADF run SSIS package
+
+*Data Factory consideration
+- ADF v1 and V2
+- v1: JSON configuration
+- v2: GUI (recommend)
+- build options: PowerShell, .NET, Python, REST, ARM
+- DEVops, Key Vault
+- many interaction with other service
+- ADF is not a data storage solution and you write data to destination
+- security HTTP/TLS enable
+
+ADF 6 main components 
+- activities
+- pipeline: GUI or code
+- Integration: 
+- Trigger: scheduler
+- linked service, connecting to source/output: *Azure SQL, blob, Cosmos DB*
+- data set: file, SQL tables, etc
+- up to 800 in same Azure subscription
 
 
 
