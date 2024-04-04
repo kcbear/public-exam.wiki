@@ -91,7 +91,8 @@ ADF 6 main components
 - data set: file, SQL tables, etc
 - up to 800 in same Azure subscription
 
-
+say Activity to call a DB store proc, which requires u to define Activity and Linked service to target DB 
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/14e6e07f-ef4d-4b3b-8beb-2d78d673ebdb)
 
 
 
