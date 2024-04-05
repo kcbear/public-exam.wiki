@@ -161,9 +161,13 @@ Synapse pipeline
 Dedicated SQL Pool/Azure SQL Data Warehouse
 - SQL server VS Massive Parallel Processing (MPP) architecture
 - compute and storage separate
+- map and reduce
 
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/8cacaf7a-d09a-4aa3-9fc4-a15e29f34d33" width="600" height="400">
 
+- polybase/ read.write T-SQL to external storage/file.csv.parquest.etc
+- External Table not store data but define schema of the file
+-  
 
 
 
