@@ -155,6 +155,14 @@ single environment for multiple integrated Azure services
 
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/3333a8f4-5001-4375-90dc-29c52aa41fcb" width="600" height="400">
 
+Synapse pipeline
+- ingest/transform/orchestrate
+
+Dedicated SQL Pool/Azure SQL Data Warehouse
+- SQL server VS Massive Parallel Processing (MPP) architecture
+- compute and storage separate
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/8cacaf7a-d09a-4aa3-9fc4-a15e29f34d33" width="600" height="400">
 
 
 
