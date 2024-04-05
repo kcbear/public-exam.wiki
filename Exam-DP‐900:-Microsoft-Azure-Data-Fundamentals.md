@@ -113,8 +113,8 @@ Triggers
 - when pipeline runs
 - 3 types: schedule (on/at), tumbling window (every 2hours), Event based (file arrival)
 
-
-
+Summary
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/a9392e12-c0c5-49dd-8124-b90bc8a13696)
 
 
 
