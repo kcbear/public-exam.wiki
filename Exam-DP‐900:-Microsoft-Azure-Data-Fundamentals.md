@@ -119,7 +119,17 @@ Summary
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/a9392e12-c0c5-49dd-8124-b90bc8a13696" width="400" height="200">
 
 
+### Essentials Azure Databricks
+Tool to process large amount of data
+- cloud based Spark: Streaming, ML, Graph API, SQL/DataFrames
+- integration with Azure AD, ADF, Azure Storage
+- Security Compilances: PCIDSS, FedRAMP
+- Cluster autoscale
+- Workspace -> NOTEBOOK to read/write/query/visualize datasets
 
+Capabilities: ETL, ML, Streaming
+- ETL: ADF, plenty of connector options
 
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/76f22507-3277-4d10-a312-2c828cb670ce" width="500" height="300">
 
 
