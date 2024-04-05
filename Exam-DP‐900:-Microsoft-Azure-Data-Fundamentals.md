@@ -132,4 +132,20 @@ Capabilities: ETL, ML, Streaming
 
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/76f22507-3277-4d10-a312-2c828cb670ce" width="500" height="300">
 
+- Machine learning
+MLflow for E2E ML lifecycle, Azure ML and Azure Devops
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/526023e7-c0b3-4a0a-b120-702878136f95" width="500" height="300">
+
+- Streaming
+Structure streaming/Spark SQL Engine/DataFrame API/Queriable via SQL/IoT, Sensors, social network 
+
+e.g. finding the neighbourhood giving most tips:
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/26d4a42e-cd1c-416d-9f3d-6e545c0baf9d" width="500" height="300">
+
+
+
+
+
 
