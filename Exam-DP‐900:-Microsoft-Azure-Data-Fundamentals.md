@@ -149,6 +149,14 @@ single environment for multiple integrated Azure services
 
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/42ab1135-f996-414f-a97a-3a1ec8297da7" width="600" height="400">
 
+- Synapse workspace/Studio
+- Storage/Compute/Ingestion.Orchestration/Monitoring/Connected services
+- compute/serverless SQL pool/ pay for amount of data processed
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/3333a8f4-5001-4375-90dc-29c52aa41fcb" width="600" height="400">
+
+
+
 
 
 
