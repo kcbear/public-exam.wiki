@@ -167,7 +167,9 @@ Dedicated SQL Pool/Azure SQL Data Warehouse
 
 - polybase/ read.write T-SQL to external storage/file.csv.parquest.etc
 - External Table not store data but define schema of the file
--  
+
+Spark on Synapse
+- read data/dataframe/transform/filter/write
 
 
 
