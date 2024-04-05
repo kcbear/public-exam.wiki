@@ -54,8 +54,8 @@ Using Streaming data
 - Website -> Azure event hub (Messaging)-> Stream Analytics, near real-time results
 - Stream analytics, require customer data for lookup reference data, query Azure SQL DB on new record
 - solution
-![image](https://github.com/kcbear/AZ-exam/assets/26342445/0e1a13fa-a7f9-40c3-9c73-26d48f6f1afd)
 
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/0e1a13fa-a7f9-40c3-9c73-26d48f6f1afd" width="500" height="300">
 
 ### Azure Data Factory/ cloud based, data integration service, orchestration
 - Data Processing Challenges: require to combine/transform multiple data sources for an insight
@@ -92,7 +92,8 @@ ADF 6 main components
 - up to 800 in same Azure subscription
 
 say Activity to call a DB store proc, which requires u to define Activity and Linked service to target DB 
-![image](https://github.com/kcbear/AZ-exam/assets/26342445/14e6e07f-ef4d-4b3b-8beb-2d78d673ebdb)
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/14e6e07f-ef4d-4b3b-8beb-2d78d673ebdb)" width="500" height="300">
 
 
 Integration runtime provision
@@ -114,7 +115,8 @@ Triggers
 - 3 types: schedule (on/at), tumbling window (every 2hours), Event based (file arrival)
 
 Summary
-![image](https://github.com/kcbear/AZ-exam/assets/26342445/a9392e12-c0c5-49dd-8124-b90bc8a13696)
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/a9392e12-c0c5-49dd-8124-b90bc8a13696" width="400" height="200">
 
 
 
