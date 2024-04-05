@@ -144,6 +144,10 @@ e.g. finding the neighbourhood giving most tips:
 
 <img src="https://github.com/kcbear/AZ-exam/assets/26342445/26d4a42e-cd1c-416d-9f3d-6e545c0baf9d" width="500" height="300">
 
+### Azure Synapse Analytics,  Modern Data Warehouse architecture
+single environment for multiple integrated Azure services
+
+<img src="https://github.com/kcbear/AZ-exam/assets/26342445/42ab1135-f996-414f-a97a-3a1ec8297da7" width="600" height="400">
 
 
 
