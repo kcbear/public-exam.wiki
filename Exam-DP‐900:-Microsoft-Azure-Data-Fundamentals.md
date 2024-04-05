@@ -85,7 +85,7 @@ SQL server integration
 ADF 6 main components 
 - activities
 - pipeline: GUI or code
-- Integration: 
+- Integration runtime: compute resource
 - Trigger: scheduler
 - linked service, connecting to source/output: *Azure SQL, blob, Cosmos DB*
 - data set: file, SQL tables, etc
@@ -93,6 +93,31 @@ ADF 6 main components
 
 say Activity to call a DB store proc, which requires u to define Activity and Linked service to target DB 
 ![image](https://github.com/kcbear/AZ-exam/assets/26342445/14e6e07f-ef4d-4b3b-8beb-2d78d673ebdb)
+
+
+Integration runtime provision
+- Azure IR: public end point
+- self hosted IR: private, on prem
+- Azure SSIS IR
+- Auto Resolve Integration Runtime
+
+Linked Service and Datasets
+- Data store: Azure SQL, Cosmos DB, and 87 total
+- External Compute service: Azure ML, Databricks, etc
+
+Dataset = Data structure
+- SQL DB -> Tables
+- blob storage -> Files
+
+Triggers
+- when pipeline runs
+- 3 types: schedule (on/at), tumbling window (every 2hours), Event based (file arrival)
+
+
+
+
+
+
 
 
 
