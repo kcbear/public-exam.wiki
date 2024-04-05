@@ -1,0 +1,1 @@
+To become a Microsoft Certified DevOps Engineer Expert, first take either AZ-104 or AZ-204. Then, take AZ-400
