@@ -1,3 +1,7 @@
+
+![image](https://github.com/kcbear/AZ-exam/assets/26342445/5e7e31d7-3f0d-40bc-97e7-0672189686b6)
+
+
 Q: Azure pay as u go
 
 
