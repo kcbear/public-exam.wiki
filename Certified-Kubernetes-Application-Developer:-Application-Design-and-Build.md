@@ -1,3 +1,10 @@
+### build image from Dockerfiles
+docker image build -t ckad:docker . <-- all files in such directory
+
+- to verify
+
+docker ls
+
 ### tag/Dockerfile
 cd /app
 
@@ -27,3 +34,5 @@ podman **save** **--format** oci-archive -o ckad.tar ckad:pluralsight
 - to verify
 
 ls ckad.tar
+
+
