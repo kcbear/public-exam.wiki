@@ -1,0 +1,29 @@
+### tag/Dockerfile
+cd /app
+
+**podman --help**
+
+podman **image build -t** ckad:pluralsight **-f** /configs/Dockerfile .
+
+- to verify
+
+podman image ls
+
+### image push to repo
+podman image ls
+
+podman image **tag** ckad:pluralsight **docker.io/myrepo/ckad:pluralsight**
+
+- to verify
+
+podman image ls
+
+
+### archiving image to oci-archive
+podman save --help
+
+podman **save** **--format** oci-archive -o ckad.tar ckad:pluralsight
+
+- to verify
+
+ls ckad.tar
