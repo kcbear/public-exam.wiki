@@ -15,13 +15,5 @@ https://medium.com/@singhleena0007/starting-an-llm-artificial-intelligence-ai-co
 
 
 
-koning/vantage one code base/ - workflow engineering tool, bbs github
-bluezone schema/ build command service/ send commands to COP/ 
-command service / aurora schema/ vantage one service BZ schema/ 
-
-aurora send to vantage one
-
-
-
 
 
