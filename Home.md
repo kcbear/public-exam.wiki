@@ -12,3 +12,16 @@ https://app.pluralsight.com/library/courses/ckad-application-design-build-cert/t
 https://medium.com/@singhleena0007/starting-an-llm-artificial-intelligence-ai-course-5-subjects-with-online-free-courses-domains-3ca585d100f8
 
 [Introduction to Machine Learning](https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/)
+
+
+
+koning/vantage one code base/ - workflow engineering tool, bbs github
+bluezone schema/ build command service/ send commands to COP/ 
+command service / aurora schema/ vantage one service BZ schema/ 
+
+aurora send to vantage one
+
+
+
+
+
