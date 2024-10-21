@@ -1,3 +1,12 @@
+## Main 3 big tickets
+
+1. Build image from DockerFile
+2. Name and Tag images
+3. Save image as OCI archives
+
+
+-- Exam scenario ---
+
 ### build image from Dockerfiles
 docker image build -t ckad:docker . <-- all files in such directory
 
