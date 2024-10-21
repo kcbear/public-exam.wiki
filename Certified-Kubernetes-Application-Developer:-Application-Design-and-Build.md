@@ -6,6 +6,7 @@
 
 
 -- Exam scenario ---
+https://github.com/nigelpoulton/ckad
 
 ### build image from Dockerfiles
 docker image build -t ckad:docker . <-- all files in such directory
