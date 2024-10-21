@@ -5,6 +5,8 @@
 3. Save image as OCI archives
 
 
+***
+
 -- Exam scenario ---
 https://github.com/nigelpoulton/ckad
 
@@ -44,5 +46,51 @@ podman **save** **--format** oci-archive -o ckad.tar ckad:pluralsight
 - to verify
 
 ls ckad.tar
+
+
+
+***
+
+
+### jobs and cronjobs
+
+- K8s api
+- jobs/run pods to *completion*/managed by a **controller**
+- restarts/retires/kill it/TTL
+- a question may appear as having a pod but it may ask for a JOB actually!
+
+Yaml explain:
+
+- container (app) - hold and run app code
+- pod template - run on K8s / start container
+- job template - running the pod 
+- cronjob - creating the job against schedule / watch the clock
+
+![image](https://github.com/user-attachments/assets/b39ea86d-f69a-4ddd-8e95-928951039288)
+
+### Jobs
+
+- kubectl apply -f job1.yml / to create job according to yaml
+- kubectl get jobs --watch
+- kubectl get pods --watch
+- restartPolicy: Never <-- good for troubleshooting as last pod stays
+
+### Cronjobs
+
+- Timezone comes from K8s API server
+- cronjobs check every 10 sec for new tasks
+- 100+ any job missed then cronjob controller wont try more / startingDeadLineSeconds means job to start within this period and job may be missed if a low value such as 10 sec as cronjob controller runs every 10 sec 
+- concurrencyPolicy
+
+-- Exam scenario ---
+
+- kind: Job -> kind CronJob / turning a job into cronjob
+- job spec can be embedded/reuse, adding **schedule:** "*/2 * * * *" <-- every 2 min 
+
+
+
+
+
+
 
 
