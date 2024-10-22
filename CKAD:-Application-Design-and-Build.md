@@ -108,10 +108,16 @@ Multi-container pods
 - **Ambassador Pattern** : sidecar/ambassador container runs alongside the app container for as long as the pod runs
 
 ![image](https://github.com/user-attachments/assets/91951a6c-d05c-498f-85f2-18e4c364163b)
-- database env can vary and instead of code in the Main app, information or knowledge is hosted in ambassador container. communication via localhost/intercept
+- database env can vary and instead of code in the Main app, information or knowledge is hosted in ambassador container. communication via localhost/intercept / proxying the DB connection
 
+- **Adapter Pattern** : keep original format in outputs of Main app, Adapter convert to target format and output
 
+![image](https://github.com/user-attachments/assets/7abbbbc5-c836-436e-8be9-286ab63c318b)
 
+- init container: governs running sequence of container, startup depends on another container status
+
+![image](https://github.com/user-attachments/assets/0f7956e0-7a61-499d-9261-8d7d9c0508be)
+![image](https://github.com/user-attachments/assets/cb61fbf0-df44-4d9c-ac86-1877aa420ac4)
 
 
 
