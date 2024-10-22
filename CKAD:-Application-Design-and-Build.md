@@ -84,10 +84,19 @@ Yaml explain:
 
 -- Exam scenario ---
 
+Q1 job to cronjob
 - kind: Job -> kind CronJob / turning a job into cronjob
 - job spec can be embedded/reuse, adding **schedule:** "*/2 * * * *" <-- every 2 min 
+- to verify: kubectl get cronjobs
 
+Q2 cronjob occasionally start failed
+- startingDeadlineSeconds <-- less than 10sec value leads to job missing
+- increase to 10 seconds
 
+Q3 troubleshooting, access logs of failed pods, job in **SOME** namespace
+- kubectl config set-context --current --namespace=pluralsight  <-- Will make all commands against the same namespace
+- restartPolicy: OnFailure <-- update it to **Never**
+- to verify / kubectl describe job ckad1
 
 
 
