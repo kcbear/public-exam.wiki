@@ -99,6 +99,18 @@ Q3 troubleshooting, access logs of failed pods, job in **SOME** namespace
 - to verify / kubectl describe job ckad1
 
 
+***
+
+Multi-container pods
+
+- why multiple containers? integrated env while every container does 1 thing only/separation of concerns
+- Main app/ sidecar
+- **Ambassador Pattern** : sidecar/ambassador container runs alongside the app container for as long as the pod runs
+
+![image](https://github.com/user-attachments/assets/91951a6c-d05c-498f-85f2-18e4c364163b)
+
+
+
 
 
 
