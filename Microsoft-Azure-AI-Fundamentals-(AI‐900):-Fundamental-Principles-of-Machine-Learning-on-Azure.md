@@ -25,5 +25,4 @@ ML
 2. enter data and real time endpoint to test model
 
 ### Classification pipeline
-'""""""""
-
+1. 
