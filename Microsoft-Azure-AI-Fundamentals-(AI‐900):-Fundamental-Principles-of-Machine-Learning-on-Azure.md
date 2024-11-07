@@ -3,6 +3,13 @@ ML
 - Azure Automated ML
 - Azure Solution Designer
 
+### Data preparation
+1. Normalization, scale data, cleaning data
+2. ML algorithm cheat sheet, aka.ms/micheatsheet
+![image](https://github.com/user-attachments/assets/52f22d50-6ee3-4f6d-b3e0-1813b766a5d8)
+
+
+
 ### Regression pipeline
 ![image](https://github.com/user-attachments/assets/17bc8576-65c7-4b15-9c9e-6e76ea9f7be2)
 
