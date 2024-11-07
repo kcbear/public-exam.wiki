@@ -13,5 +13,8 @@ ML
 1. R2 score/ higher/ better
 2. Root_Mean_Squared_Error/ larger/ worse
 
+- deploying/endpoint/Test
+1. Model > Deploy > web service > computer type: Azure container instance 
+2. enter data and real time endpoint to test model
 
 ### Classification pipeline
