@@ -25,4 +25,5 @@ ML
 2. enter data and real time endpoint to test model
 
 ### Classification pipeline
-1. 
+1. confusion matrix/truth table over labels, (2)^2. complexity
+2. 
