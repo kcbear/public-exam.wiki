@@ -17,7 +17,7 @@ ML
 1. Compute instances, Compute clusters, Kubernetes clusters, and Attached computes
 
 - evaluate_model
-1. R2 score/ higher/ better
+1. R2 score (coefficient of determination)/ higher/ better
 2. Root_Mean_Squared_Error/ larger/ worse
 
 - deploying/endpoint/Test
@@ -25,3 +25,5 @@ ML
 2. enter data and real time endpoint to test model
 
 ### Classification pipeline
+'""""""""
+
