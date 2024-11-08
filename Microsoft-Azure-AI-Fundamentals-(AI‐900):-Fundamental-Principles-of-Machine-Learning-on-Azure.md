@@ -45,3 +45,10 @@ ML
 - Score model, link with Train Model and Split data (usage portion)
 - drop evaluate model
 
+8. create real-time inference pipeline,
+- 'Web service input', move linkage to from 'Select columns in dataset' to 'Apply Transformation' 
+- exclude the prediction column under 'Select columns in dataset'
+- delete evaluate modudle
+- Run new experiment 
+- > Deploy!, compute type to Azure container instance
+- > Endpoints, > Test, result as "Scored Labels"
