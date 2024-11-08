@@ -72,3 +72,15 @@ ML
 For Azure AI-900, it’s enough to recognize that Automated ML is for quick, automated solutions, while ML Designer allows for custom workflows through a visual interface.
 
 - Types of ML
+1. regression: predict a numerical value
+2. classification: predict a category or class
+3. clustering: group similar 
+4. deep learning: identifying patterns in unstructured data 
+
+- Data preparation
+1. clean/normalize/split: training and validation set
+
+- Model deployment
+1. inference pipelines for others to use and make predictions/access REST API and key
+2. Azure Container Instance: for testing or a small deployment
+3. Azure Kubernetes in any sort of non‑testing scenario
