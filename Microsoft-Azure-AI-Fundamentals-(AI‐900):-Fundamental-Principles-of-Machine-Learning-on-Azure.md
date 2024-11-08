@@ -44,6 +44,10 @@ ML
 - train Model, include the column to tell the model try to predict such column
 - Score model, link with Train Model and Split data (usage portion)
 - drop evaluate model
+![image](https://github.com/user-attachments/assets/42aa71dc-05b2-4960-8dc9-a73ed784a950)
+
+- evaluation results: ROC curve, Precision-recall curve, Lift Curve, **confusion matrix**
+
 
 8. create real-time inference pipeline,
 - 'Web service input', move linkage to from 'Select columns in dataset' to 'Apply Transformation' 
@@ -52,3 +56,9 @@ ML
 - Run new experiment 
 - > Deploy!, compute type to Azure container instance
 - > Endpoints, > Test, result as "Scored Labels"
+![image](https://github.com/user-attachments/assets/07c8b9a0-2586-4805-8c4c-a9ff7e739000)
+
+
+### Clustering model
+- the test only requires you to know evaluation metrics for classification and regression
+- 
