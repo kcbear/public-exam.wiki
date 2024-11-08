@@ -61,4 +61,14 @@ ML
 
 ### Clustering model
 - the test only requires you to know evaluation metrics for classification and regression
-- 
+- K-Means clustering
+![image](https://github.com/user-attachments/assets/84e9162b-db06-479c-9bcc-f6894414bbbc)
+- Algorithm options: number of centroids to change the number of cluster
+
+
+### Exam Tips
+- terminology: data set, label, 
+- Azure automated ML & Azure ML designer: 
+For Azure AI-900, it’s enough to recognize that Automated ML is for quick, automated solutions, while ML Designer allows for custom workflows through a visual interface.
+
+- Types of ML
