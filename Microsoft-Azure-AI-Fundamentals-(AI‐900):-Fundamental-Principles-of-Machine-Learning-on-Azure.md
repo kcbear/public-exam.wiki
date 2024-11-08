@@ -26,4 +26,22 @@ ML
 
 ### Classification pipeline
 1. confusion matrix/truth table over labels, (2)^2. complexity
-2. 
+2. ![image](https://github.com/user-attachments/assets/568d8029-971c-48d5-94d2-cdfaf2b61453)
+3. training pipelines: using a dataset to train a model.
+4. inference pipelines, make predictions. A web service output, MD pipeline, TD pipeline, NO evaluation model as it's not useful in making predictions, A web service input with the same features and label
+
+![image](https://github.com/user-attachments/assets/f1c7c326-d7b6-491b-8e5b-791f5ab874cd)
+
+5. deploy in AKS/Azure container instance
+6. real time and batch pipeline options
+7. workspace > Designer > Component > drag and drop below:
+- Sample Data
+- select columns in Dataset/include/exclude
+- clean missing data, exclude the column you are going to predict
+- normalize data, 
+- split data, faction of rows. 0.7 means 70% used for training
+- Two class logistic regression
+- train Model, include the column to tell the model try to predict such column
+- Score model, link with Train Model and Split data (usage portion)
+- drop evaluate model
+
