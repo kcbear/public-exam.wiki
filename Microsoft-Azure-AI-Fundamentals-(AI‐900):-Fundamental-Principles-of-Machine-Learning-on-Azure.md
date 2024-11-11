@@ -7,6 +7,7 @@ ML
 1. Normalization, scale data, cleaning data
 2. ML algorithm cheat sheet, aka.ms/micheatsheet
 ![image](https://github.com/user-attachments/assets/52f22d50-6ee3-4f6d-b3e0-1813b766a5d8)
+3. label: to be predicted, feature: input
 
 
 
@@ -84,3 +85,5 @@ For Azure AI-900, it’s enough to recognize that Automated ML is for quick, aut
 1. inference pipelines for others to use and make predictions/access REST API and key
 2. Azure Container Instance: for testing or a small deployment
 3. Azure Kubernetes in any sort of non‑testing scenario
+
+
