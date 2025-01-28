@@ -140,6 +140,6 @@ actually want a class that doesn't provision the volume until a pod tries to mou
 
 ![image](https://github.com/user-attachments/assets/2f2686d0-875c-4477-9ae9-53e1df8bbfab)
 
-
 ![image](https://github.com/user-attachments/assets/d8ff25ca-6fff-4d01-9e00-c207d7c4411c)
 
+![image](https://github.com/user-attachments/assets/130e68e9-567d-45e8-9654-1debdd6f8ac8)
