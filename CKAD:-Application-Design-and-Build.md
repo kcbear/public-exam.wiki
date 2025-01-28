@@ -120,7 +120,7 @@ Multi-container pods
 ![image](https://github.com/user-attachments/assets/cb61fbf0-df44-4d9c-ac86-1877aa420ac4)
 
 
-## Persistent and Ephemeral Volumes
+### Persistent and Ephemeral Volumes
 
 * PersistentVolumes, PersistentVolumeClaims, and StorageClasses
 
