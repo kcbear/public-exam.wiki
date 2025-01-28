@@ -120,4 +120,15 @@ Multi-container pods
 ![image](https://github.com/user-attachments/assets/cb61fbf0-df44-4d9c-ac86-1877aa420ac4)
 
 
+## Persistent and Ephemeral Volumes
+
+* PersistentVolumes, PersistentVolumeClaims, and StorageClasses
+
+![image](https://github.com/user-attachments/assets/aa95758e-8b83-4d06-b603-96142b3afa60)
+
+The whole point of volumes in Kubernetes is to decouple application data from the actual application itself and the containers the application runs in.
+
+Cloud clusters can only use cloud storage. Anyway, I guess for on‑prem it could be NetApp or EMC or whatever. Then, if you're in the cloud, maybe on AWS, it might be Elastic Block Store, or if you're in Azure, it might be Azure file
+
+The thing that glues the storage to the cluster is a driver or a plugin. So, whatever the **external storage** happens to be here, in order for it to be used on **Kubernetes, you've got to install the right driver or plugin on your cluster**
 
