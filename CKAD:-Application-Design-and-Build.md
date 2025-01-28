@@ -132,6 +132,8 @@ Cloud clusters can only use cloud storage. Anyway, I guess for on‑prem it coul
 
 The thing that glues the storage to the cluster is a driver or a plugin. So, whatever the **external storage** happens to be here, in order for it to be used on **Kubernetes, you've got to install the right driver or plugin on your cluster**
 
+normal pattern is to use a StorageClass to define a class of storage with all of the features that you want from the back‑end system. Then, when you deploy your Pods, you reference a PersistentVolumeClaim that makes a reference to the class. And when the is Pod scheduled, storage on the back end here gets dynamically provisioned and attached to the Pod
+
 ### storage class
 
 actually want a class that doesn't provision the volume until a pod tries to mount it. Which if you haven't used it before, is a nice little feature that avoids the potential of a volume being created before a pod, and then when the pod actually does get created and scheduled, it gets scheduled to a node that doesn't have access to that volume. Which actually does happen in environments where a single cluster spans multiple zones or regions, but the storage doesn't.
