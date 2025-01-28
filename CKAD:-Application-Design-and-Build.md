@@ -136,6 +136,9 @@ normal pattern is to use a **StorageClass** to define a class of storage with al
 
 ### storage class
 
+storage plugins run as system pods managed by a daemon set (thus run on every node)
+
+
 actually want a class that doesn't provision the volume until a pod tries to mount it. Which if you haven't used it before, is a nice little feature that avoids the potential of a volume being created before a pod, and then when the pod actually does get created and scheduled, it gets scheduled to a node that doesn't have access to that volume. Which actually does happen in environments where a single cluster spans multiple zones or regions, but the storage doesn't.
 
 **volumeBindingMode: WaitForFirstConsumer**. Basically, even if a PVC is created, don't create the actual volume until a pod claims it.
