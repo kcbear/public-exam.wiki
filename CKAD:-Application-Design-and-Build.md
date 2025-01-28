@@ -160,7 +160,7 @@ check deployment.yaml, then locate **containers**, **volumes**, **PVC** names
 - check PVC exists 
 **kubectl get pvc**
 
-- use describe to get fail reasons
+- use describe to get fail reasons, maybe a PVC with wrong name!
 **kubectl describe pod <pod name>**
 
 - after deployment.yaml correction
@@ -175,7 +175,16 @@ share emptyDir ephemeral volume
 ![image](https://github.com/user-attachments/assets/872824d4-470f-47e9-a287-a71bf35e0298)
 
 
+### RECAP!
 
+- perform basic tasks with **OCI container images** using the tools that will be available to you in your exam environment. We looked at **Builder, Docker, and Podman**
+- **pod runs through to successful completion**. And at first glance, it might sound like that's a pod question, but really, they're asking you to **wrap a pod in a job**.
+- **certain times or at certain intervals**, they're talking about **CronJobs**
+- multi‑container pods, **initContainers and sidecars**
+- pod can have multiple **initContainers**,  execute in the order that you list them. Oh, and **in series**
+- **sidecar**,  regular containers under the normal container block in the pod template, implementing **separation** of concerns
+![image](https://github.com/user-attachments/assets/1e870b94-d4af-4274-a1bc-83d4f6f30101)
 
+- **persistent and ephemeral volumes.** These are about **separating** the lifecycle of application **data** from the **application** itself.
 
-
+- **PersistentVolumeClaims and StorageClasses, as well as Ephemeral Volumes** for use cases like caching and other temporary data stores
