@@ -148,3 +148,28 @@ actually want a class that doesn't provision the volume until a pod tries to mou
 ![image](https://github.com/user-attachments/assets/d8ff25ca-6fff-4d01-9e00-c207d7c4411c)
 
 ![image](https://github.com/user-attachments/assets/130e68e9-567d-45e8-9654-1debdd6f8ac8)
+
+
+App failing to start, "pending":
+
+- set namespace
+**kubectl config set-context --current --namespace=backend**
+
+check deployment.yaml, then locate **containers**, **volumes**, **PVC** names
+
+- check PVC exists 
+**kubectl get pvc**
+
+- use describe to get fail reasons
+**kubectl describe pod <pod name>**
+
+- after deployment.yaml correction
+
+**kubectl delete -f deployment.yaml**
+
+**kubectl apply -f deployment.yaml**
+
+
+
+
+
