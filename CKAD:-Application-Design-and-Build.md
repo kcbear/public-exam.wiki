@@ -169,6 +169,12 @@ check deployment.yaml, then locate **containers**, **volumes**, **PVC** names
 
 **kubectl apply -f deployment.yaml**
 
+-------
+
+share emptyDir ephemeral volume
+![image](https://github.com/user-attachments/assets/872824d4-470f-47e9-a287-a71bf35e0298)
+
+
 
 
 
