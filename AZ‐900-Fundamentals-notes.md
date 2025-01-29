@@ -6,6 +6,8 @@ Introduction
 5. Azure mobile Apps
 6. ARM templates - automate infra setup/idempotent
 
+[Microsoft Azure Fundamentals: Describe cloud concepts](https://learn.microsoft.com/en-us/training/paths/microsoft-azure-fundamentals-describe-cloud-concepts/)
+
 Cloud concept
 1. compute/network/storage
 2. low cost/easy adoption/unlimited resources
@@ -20,6 +22,8 @@ Cloud service models
 * PaaS - App Services, Azure CDN, Cosmos DB - Super set of IaaS = server+network+middleware, web app life cycle/avoid license hell/  
 * SaaS - Microsoft 365 - managed rental software/client pay access fee
 * Serverless - run on someone's server. e.g. Azure Functions.  - a single function of code can be hosted, deployed, run, managed but no maintain of full application
+
+[Describe Azure architecture and services](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/)
 
 Compute
 1. scale set/HA/Auto scaling. Baseline VM is what to be copied to make the scale set VMs
